@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "motorheat"
+version = "0.1.0"
+description = "Estimate how long a motor can hold a torque before its winding overheats, from datasheet values."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+motor-heat = "motorheat.cli:main"
+
+[tool.setuptools]
+packages = ["motorheat"]
+
+[tool.setuptools.package-data]
+motorheat = ["motors/*.toml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

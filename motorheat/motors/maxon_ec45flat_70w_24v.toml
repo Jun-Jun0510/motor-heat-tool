@@ -1,0 +1,17 @@
+# maxon EC 45 flat Ø43.5 mm, brushless, 70 W, 24 V（品番 651614）
+# 値はすべて公開データシートから。
+#   製品ページ: https://www.maxongroup.com/maxon/view/product/651614
+#   カタログ:   https://www.maxongroup.com/medias/sys_master/root/8882563186718/EN-21-299.pdf
+# R と kt は maxon の約束（端子間抵抗、データシートの電流）に従う。
+
+name = "maxon EC 45 flat 70 W 24 V (651614)"
+
+r25_ohm          = 0.573    # 端子間抵抗 (25 °C) [Ω]
+kt_nm_per_a      = 0.0404   # トルク定数 [Nm/A]
+rated_torque_nm  = 0.134    # 定格トルク（最大連続トルク, 4750 rpm）[Nm]
+rated_current_a  = 3.29     # 定格電流 [A]
+rth_wh_k_per_w   = 6.64     # 熱抵抗 巻線-ハウジング [K/W]
+rth_ha_k_per_w   = 2.55     # 熱抵抗 ハウジング-周囲 [K/W]
+tau_w_s          = 43.1     # 巻線の熱時定数 [s]
+tau_m_s          = 127.0    # モータの熱時定数 [s]
+t_max_c          = 125.0    # 最大巻線温度 [°C]
